@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Image Downloader",
+  "version": "1.0",
+  "description": "Scrapes and filters high-res images from any page for bulk downloading.",
+  "permissions": [
+    "downloads",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  }
+}
